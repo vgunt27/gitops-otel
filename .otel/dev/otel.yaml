@@ -1,0 +1,25 @@
+clusterName: minikube
+environment: lab
+
+splunkPlatform:
+  endpoint: "https://3.20.234.158:8088/services/collector/event"
+  token: 'asdfasdftest'
+  index: kubernetes
+  insecureSkipVerify: true
+  logsEnabled: true
+  metricsEnabled: false
+
+splunkObservability:
+  realm: us1
+  accessToken: 'aasdfaf'
+  metricsEnabled: true
+  tracesEnabled: true
+
+agent:
+  enabled: true
+
+clusterReceiver:
+  enabled: true
+
+gateway:
+  enabled: false
