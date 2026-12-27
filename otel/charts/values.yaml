@@ -1,0 +1,19 @@
+clusterName: minikube
+environment: development
+
+# Metrics and APM
+splunkObservability:
+  realm: "us1"
+  accessToken: "asdfasfsdfdfa"
+  metricsEnabled: true
+  tracesEnabled: true
+
+# Logs
+splunkPlatform:
+  endpoint: "https://default.main.keen-hall-3ufjhjk.cribl.cloud:8088/services/collector"
+  token: "asdfadfasfdf'"
+  index: "k8s"
+  logsEnabled: true
+  metricsEnabled: false
+  tracesEnabled: false
+  insecureSkipVerify: true   # true only for a trial/self-signed certificate
